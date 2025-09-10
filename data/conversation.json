@@ -1,0 +1,470 @@
+[
+  {
+    "persona": "Calm Cooperative Patient",
+    "conversation": [
+      { "speaker": "Doctor", "text": "Good morning. What can I help you with today?" },
+      { "speaker": "Patient", "text": "Hi Doctor. I've had a persistent cough for about a week now." },
+      { "speaker": "Doctor", "text": "I see. Is it a dry cough or are you bringing anything up?" },
+      { "speaker": "Patient", "text": "It's mostly dry, especially at night." },
+      { "speaker": "Doctor", "text": "Any other symptoms? Fever, sore throat, or shortness of breath?" },
+      { "speaker": "Patient", "text": "No fever, just a bit of a scratchy throat. No trouble breathing." },
+      { "speaker": "Doctor", "text": "Alright. Let's have a listen to your lungs." }
+    ]
+  },
+  {
+    "persona": "Calm Cooperative Patient",
+    "conversation": [
+      { "speaker": "Doctor", "text": "Hello, how are you feeling?" },
+      { "speaker": "Patient", "text": "Not great. I've been running a fever since yesterday evening." },
+      { "speaker": "Doctor", "text": "Have you taken your temperature? What was the reading?" },
+      { "speaker": "Patient", "text": "Yes, it was 101.5°F this morning." },
+      { "speaker": "Doctor", "text": "Okay. Any chills, body aches, or other symptoms I should know about?" },
+      { "speaker": "Patient", "text": "I have some mild body aches and I feel pretty tired." },
+      { "speaker": "Doctor", "text": "Understood. We'll do a quick check to see what might be causing it." }
+    ]
+  },
+  {
+    "persona": "Calm Cooperative Patient",
+    "conversation": [
+      { "speaker": "Doctor", "text": "What brings you in today?" },
+      { "speaker": "Patient", "text": "I've been experiencing some chest pain on and off for the past two days." },
+      { "speaker": "Doctor", "text": "Can you describe the pain? Is it sharp, dull, or a pressure-like feeling?" },
+      { "speaker": "Patient", "text": "It's more of a dull ache, right in the center of my chest." },
+      { "speaker": "Doctor", "text": "Does anything make it better or worse, like changing position or taking a deep breath?" },
+      { "speaker": "Patient", "text": "Not really, it seems to come and go on its own." },
+      { "speaker": "Doctor", "text": "Okay, it's very important we look into this. Let's start with an EKG." }
+    ]
+  },
+  {
+    "persona": "Calm Cooperative Patient",
+    "conversation": [
+      { "speaker": "Doctor", "text": "Hi there. Tell me what's been going on." },
+      { "speaker": "Patient", "text": "I've been having some stomach issues for a few days. Mostly cramping and bloating." },
+      { "speaker": "Doctor", "text": "I'm sorry to hear that. Have you noticed if it's worse after eating certain foods?" },
+      { "speaker": "Patient", "text": "I haven't paid close attention, but it does seem to feel worse after meals." },
+      { "speaker": "Doctor", "text": "Any nausea, vomiting, or changes in your bowel habits?" },
+      { "speaker": "Patient", "text": "A little bit of nausea, but nothing else." },
+      { "speaker": "Doctor", "text": "Let's examine your abdomen. Please lie back." }
+    ]
+  },
+  {
+    "persona": "Calm Cooperative Patient",
+    "conversation": [
+      { "speaker": "Doctor", "text": "Good afternoon. What seems to be the problem?" },
+      { "speaker": "Patient", "text": "I've had a really bad headache for the past day." },
+      { "speaker": "Doctor", "text": "Can you show me where it hurts the most?" },
+      { "speaker": "Patient", "text": "It's mainly behind my eyes and across my forehead." },
+      { "speaker": "Doctor", "text": "Is it sensitive to light or sound?" },
+      { "speaker": "Patient", "text": "Yes, light definitely makes it worse." },
+      { "speaker": "Doctor", "text": "Okay. Let's check your vitals and then we'll talk about some options." }
+    ]
+  },
+  {
+    "persona": "Calm Cooperative Patient",
+    "conversation": [
+      { "speaker": "Doctor", "text": "Hello, what can I do for you?" },
+      { "speaker": "Patient", "text": "I've developed this rash on my arm and I'm not sure what it is." },
+      { "speaker": "Doctor", "text": "Let me see. When did you first notice it?" },
+      { "speaker": "Patient", "text": "About two days ago. It started small but has spread a bit." },
+      { "speaker": "Doctor", "text": "Is it itchy or painful?" },
+      { "speaker": "Patient", "text": "It's quite itchy, but not painful to the touch." },
+      { "speaker": "Doctor", "text": "Have you used any new soaps, lotions, or been in contact with any new plants?" },
+      { "speaker": "Patient", "text": "Not that I can think of." }
+    ]
+  },
+  {
+    "persona": "Calm Cooperative Patient",
+    "conversation": [
+      { "speaker": "Doctor", "text": "What brings you in?" },
+      { "speaker": "Patient", "text": "My lower back has been really bothering me for the past week." },
+      { "speaker": "Doctor", "text": "Did you do anything to injure it? Any heavy lifting?" },
+      { "speaker": "Patient", "text": "I think I may have tweaked it while gardening last weekend." },
+      { "speaker": "Doctor", "text": "Is the pain sharp or dull? Does it radiate down your leg at all?" },
+      { "speaker": "Patient", "text": "It's a dull ache, and no, it stays in my lower back." },
+      { "speaker": "Doctor", "text": "Okay. Let's do a few simple movements to assess your range of motion." }
+    ]
+  },
+  {
+    "persona": "Calm Cooperative Patient",
+    "conversation": [
+      { "speaker": "Doctor", "text": "Hello, how can I help?" },
+      { "speaker": "Patient", "text": "I've just been feeling so tired lately, much more than usual." },
+      { "speaker": "Doctor", "text": "How long has this fatigue been going on?" },
+      { "speaker": "Patient", "text": "For a few weeks now. I'm getting enough sleep, but I still feel drained." },
+      { "speaker": "Doctor", "text": "Any changes in your diet, stress levels, or daily routine?" },
+      { "speaker": "Patient", "text": "Work has been a bit more stressful, but nothing out of the ordinary." },
+      { "speaker": "Doctor", "text": "Alright, let's run some basic blood tests to rule a few things out." }
+    ]
+  },
+  {
+    "persona": "Calm Cooperative Patient",
+    "conversation": [
+      { "speaker": "Doctor", "text": "What seems to be the trouble?" },
+      { "speaker": "Patient", "text": "I've had a couple of episodes of dizziness in the last few days." },
+      { "speaker": "Doctor", "text": "Can you describe the feeling? Is it lightheadedness or does the room feel like it's spinning?" },
+      { "speaker": "Patient", "text": "The room feels like it's spinning for a few seconds." },
+      { "speaker": "Doctor", "text": "Does it happen when you stand up quickly or change positions?" },
+      { "speaker": "Patient", "text": "Yes, it's usually when I get up from sitting or lying down." },
+      { "speaker": "Doctor", "text": "Let's check your blood pressure, both sitting and standing." }
+    ]
+  },
+  {
+    "persona": "Calm Cooperative Patient",
+    "conversation": [
+      { "speaker": "Doctor", "text": "Hi, welcome back. How have you been since your last visit?" },
+      { "speaker": "Patient", "text": "Much better, thank you. The medication for my blood pressure seems to be working well." },
+      { "speaker": "Doctor", "text": "That's great to hear. Have you experienced any side effects at all?" },
+      { "speaker": "Patient", "text": "No, none at all. I've been feeling good." },
+      { "speaker": "Doctor", "text": "Excellent. Let's get a reading today and see where you're at." }
+    ]
+  },
+  {
+    "persona": "Anxious Patient",
+    "conversation": [
+      { "speaker": "Doctor", "text": "Good morning. What can I help you with today?" },
+      { "speaker": "Patient", "text": "Doctor, I'm so worried. I have this cough that won't go away and I read online it could be a sign of lung cancer." },
+      { "speaker": "Doctor", "text": "Okay, let's not jump to the worst-case scenario. How long have you had the cough?" },
+      { "speaker": "Patient", "text": "About a week, but it feels like an eternity. What if it's pneumonia? Or worse? I can't stop thinking about it." },
+      { "speaker": "Doctor", "text": "I understand your concern. Let's take it one step at a time. Do you have a fever or any difficulty breathing?" },
+      { "speaker": "Patient", "text": "No, not really, but I just have this feeling something is seriously wrong. Are you sure it's not serious?" },
+      { "speaker": "Doctor", "text": "Based on what you're telling me, there are many less serious possibilities. Let me listen to your lungs, and we'll figure this out together." }
+    ]
+  },
+  {
+    "persona": "Anxious Patient",
+    "conversation": [
+      { "speaker": "Doctor", "text": "Hello, how are you feeling?" },
+      { "speaker": "Patient", "text": "I have a fever, Doctor. I checked it and it's 102°F. I'm terrified it could be a serious infection. My heart is racing just thinking about it." },
+      { "speaker": "Doctor", "text": "A fever is the body's way of fighting something off. It doesn't always mean it's something severe. When did it start?" },
+      { "speaker": "Patient", "text": "Last night. I couldn't sleep at all. What if I need to go to the hospital? What if it's sepsis?" },
+      { "speaker": "Doctor", "text": "Let's examine you first. Sepsis has other very specific signs that you aren't describing. Do you have any other symptoms?" },
+      { "speaker": "Patient", "text": "My whole body aches. Is that a bad sign? Should I be worried?" },
+      { "speaker": "Doctor", "text": "Body aches are very common with fevers and viruses. Let's see if we can identify the cause. Please try to take some slow, deep breaths for me." }
+    ]
+  },
+  {
+    "persona": "Anxious Patient",
+    "conversation": [
+      { "speaker": "Doctor", "text": "What brings you in today?" },
+      { "speaker": "Patient", "text": "I'm having chest pain, and I'm convinced I'm having a heart attack. I'm only 35, but you hear stories..." },
+      { "speaker": "Doctor", "text": "Okay, please tell me exactly what it feels like." },
+      { "speaker": "Patient", "text": "It's this sharp pain that comes and goes. My arm feels tingly. Is my arm supposed to feel tingly? That's a classic sign, right?" },
+      { "speaker": "Doctor", "text": "Tingling can be caused by many things, including anxiety itself. Does the pain get worse when you press on the area?" },
+      { "speaker": "Patient", "text": "I don't know, I'm too scared to press on it. Can you just do a test? An EKG? I won't be able to relax until I know for sure." },
+      { "speaker": "Doctor", "text": "Yes, of course. We will absolutely do an EKG to rule out anything serious with your heart. Let's get you hooked up to the machine." }
+    ]
+  },
+  {
+    "persona": "Anxious Patient",
+    "conversation": [
+      { "speaker": "Doctor", "text": "Hi there. Tell me what's been going on." },
+      { "speaker": "Patient", "text": "My stomach has been a mess. I have cramps and I'm so bloated. I'm worried it's appendicitis or a blockage or something terrible." },
+      { "speaker": "Doctor", "text": "Okay, where exactly is the pain located?" },
+      { "speaker": "Patient", "text": "It's kind of all over, but sometimes it's sharp on the right side. That's where the appendix is, isn't it? Should I go to the emergency room?" },
+      { "speaker": "Doctor", "text": "The pain from appendicitis is typically very severe and constant. Let me examine your abdomen. It's more likely to be something less urgent." },
+      { "speaker": "Patient", "text": "But what if it's not? What if you miss something? I have a very low pain tolerance." },
+      { "speaker": "Doctor", "text": "I promise I will be very thorough. We'll figure this out." }
+    ]
+  },
+  {
+    "persona": "Anxious Patient",
+    "conversation": [
+      { "speaker": "Doctor", "text": "What seems to be the problem?" },
+      { "speaker": "Patient", "text": "I have the worst headache of my life. I'm terrified it's an aneurysm. It came on so suddenly." },
+      { "speaker": "Doctor", "text": "An aneurysm headache is usually described as a 'thunderclap' headache, the most severe you can imagine, in an instant. Does that fit?" },
+      { "speaker": "Patient", "text": "It's really, really bad. How do I know the difference? I feel nauseous too. I think I need a CT scan right away." },
+      { "speaker": "Doctor", "text": "Nausea is common with severe headaches like migraines. Let me check your neurological responses first. Can you follow my finger with your eyes?" },
+      { "speaker": "Patient", "text": "Okay... Is everything okay? Did I do that right? My vision feels a little blurry." },
+      { "speaker": "Doctor", "text": "Your responses look normal. Let's dim the lights and talk through your symptoms a bit more." }
+    ]
+  },
+  {
+    "persona": "Anxious Patient",
+    "conversation": [
+      { "speaker": "Doctor", "text": "Hello, what can I do for you?" },
+      { "speaker": "Patient", "text": "This rash appeared on my arm and it's spreading. Could this be a flesh-eating bacteria? Or meningitis? The spots look purple." },
+      { "speaker": "Doctor", "text": "Let me have a look. A meningitis rash doesn't typically start on the arm and has a very specific appearance. This looks more like an allergic reaction." },
+      { "speaker": "Patient", "text": "But I haven't done anything different! What if I'm allergic to something in the air? Will it cover my whole body? Will my throat close up?" },
+      { "speaker": "Doctor", "text": "That's a very rare and severe reaction. This rash doesn't look like that type. Is it itchy?" },
+      { "speaker": "Patient", "text": "Extremely itchy. I can't stop scratching it, which probably makes it worse. I'm just so scared." },
+      { "speaker": "Doctor", "text": "Let's try a cream to calm the itching and inflammation. It will be okay." }
+    ]
+  },
+  {
+    "persona": "Anxious Patient",
+    "conversation": [
+      { "speaker": "Doctor", "text": "What brings you in?" },
+      { "speaker": "Patient", "text": "My back is killing me. I'm so worried it's a slipped disc. Will I need surgery? I can't be out of work." },
+      { "speaker": "Doctor", "text": "Surgery is rarely the first step for back pain. Did you do anything to cause it?" },
+      { "speaker": "Patient", "text": "I just bent over to pick up a box. Now I'm having shooting pains down my leg. That's sciatica, right? That sounds serious." },
+      { "speaker": "Doctor", "text": "Pain radiating down the leg is common with nerve irritation, but it's often treatable with rest and physical therapy. Can you stand up and try to bend forward for me?" },
+      { "speaker": "Patient", "text": "I'm afraid to. What if I make it worse? What if something 'slips' out of place even more?" },
+      { "speaker": "Doctor", "text": "Just go very slowly and stop if you feel sharp pain. Your spine is stronger than you think. Let's just see what you can do." }
+    ]
+  },
+  {
+    "persona": "Anxious Patient",
+    "conversation": [
+      { "speaker": "Doctor", "text": "Hello, how can I help?" },
+      { "speaker": "Patient", "text": "I am exhausted all the time. I'm worried I have chronic fatigue syndrome, or maybe a thyroid problem, or even cancer. The possibilities are endless." },
+      { "speaker": "Doctor", "text": "Fatigue is a very common symptom with many potential causes. Let's start with the basics. How is your sleep?" },
+      { "speaker": "Patient", "text": "I think I sleep, but I wake up feeling like I haven't slept at all. What if I have sleep apnea? I could stop breathing in my sleep." },
+      { "speaker": "Doctor", "text": "We can certainly look into that. First, I'd like to do some bloodwork to check for things like anemia or thyroid issues. That's a very common cause." },
+      { "speaker": "Patient", "text": "Okay. How long will the results take? The waiting is going to drive me crazy." },
+      { "speaker": "Doctor", "text": "Just a couple of days. We will call you as soon as they are in." }
+    ]
+  },
+  {
+    "persona": "Anxious Patient",
+    "conversation": [
+      { "speaker": "Doctor", "text": "What seems to be the trouble?" },
+      { "speaker": "Patient", "text": "I keep getting dizzy spells. The room spins and I feel like I'm going to faint. I'm scared I might have a brain tumor." },
+      { "speaker": "Doctor", "text": "That sounds very frightening. Does it happen at specific times?" },
+      { "speaker": "Patient", "text": "It feels random, which is what scares me. What if it happens while I'm driving? I could crash. I think I need an MRI of my head." },
+      { "speaker": "Doctor", "text": "While a tumor is a very rare cause of dizziness, an inner ear issue is very common. Does turning your head quickly trigger it?" },
+      { "speaker": "Patient", "text": "Sometimes, yes. My ears feel a little full. But are you sure it's not something more serious?" },
+      { "speaker": "Doctor", "text": "The connection to head movements points strongly towards an inner ear problem called vertigo. Let's do a few tests right here to check." }
+    ]
+  },
+  {
+    "persona": "Anxious Patient",
+    "conversation": [
+      { "speaker": "Doctor", "text": "Hi, welcome back. We're here to go over your test results." },
+      { "speaker": "Patient", "text": "Okay, my heart is pounding. Is it bad news? Just tell me straight. I've been imagining the worst all week." },
+      { "speaker": "Doctor", "text": "It's not bad news at all. All of your bloodwork came back completely normal." },
+      { "speaker": "Patient", "text": "Normal? But I still feel terrible. Does that mean you can't find what's wrong with me? Am I a medical mystery? What if it's something the tests can't detect?" },
+      { "speaker": "Doctor", "text": "It means we've ruled out several serious physical causes, which is excellent news. Now we can explore other possibilities, like how stress and anxiety might be affecting you physically." }
+    ]
+  },
+  {
+    "persona": "Rude/Angry Patient",
+    "conversation": [
+      { "speaker": "Doctor", "text": "Good morning. What can I help you with today?" },
+      { "speaker": "Patient", "text": "Finally. I've been waiting for 45 minutes. I have a cough, and I don't have all day." },
+      { "speaker": "Doctor", "text": "I apologize for the wait, we've had some unexpected emergencies. Can you tell me about the cough?" },
+      { "speaker": "Patient", "text": "What's to tell? It's a cough. It's annoying. I need something to get rid of it. Just write me a prescription for that Z-Pak." },
+      { "speaker": "Doctor", "text": "I need a bit more information to know if an antibiotic is the right treatment. Is the cough dry or productive?" },
+      { "speaker": "Patient", "text": "I don't know the difference. Just give me the medicine that works. This is ridiculous." },
+      { "speaker": "Doctor", "text": "Sir, I need to perform a proper examination to ensure I'm helping, not harming. Please, let me listen to your lungs." }
+    ]
+  },
+  {
+    "persona": "Rude/Angry Patient",
+    "conversation": [
+      { "speaker": "Doctor", "text": "Hello, how are you feeling?" },
+      { "speaker": "Patient", "text": "How do you think I'm feeling? I have a fever. I feel awful and this place is freezing." },
+      { "speaker": "Doctor", "text": "I'm sorry to hear that. Have you taken your temperature?" },
+      { "speaker": "Patient", "text": "Yeah, it was 101. Are you going to do something or just ask me pointless questions?" },
+      { "speaker": "Doctor", "text": "These questions help me figure out what's wrong. Any other symptoms?" },
+      { "speaker": "Patient", "text": "Look, I'm sick. That's the symptom. Just give me a shot or a pill and let me go home." },
+      { "speaker": "Doctor", "text": "I understand you want to feel better quickly, but I need to do my job. Let me check your ears and throat." }
+    ]
+  },
+  {
+    "persona": "Rude/Angry Patient",
+    "conversation": [
+      { "speaker": "Doctor", "text": "What brings you in today?" },
+      { "speaker": "Patient", "text": "My chest hurts. And if you make me wait for another test that tells me nothing, I'm going to lose it." },
+      { "speaker": "Doctor", "text": "Chest pain is something we must take very seriously. Can you describe it?" },
+      { "speaker": "Patient", "text": "It's a pain. In my chest. What more do you need? I pay good money for insurance, I expect answers, not a pop quiz." },
+      { "speaker": "Doctor", "text": "Sir, the type of pain helps me understand if it's your heart, lungs, or even muscle. I'm trying to help you." },
+      { "speaker": "Patient", "text": "Fine. It's sharp. Happy? Now are you going to do anything?" },
+      { "speaker": "Doctor", "text": "Yes. The first step is an EKG. The nurse will be right in." }
+    ]
+  },
+  {
+    "persona": "Rude/Angry Patient",
+    "conversation": [
+      { "speaker": "Doctor", "text": "Hi there. Tell me what's been going on." },
+      { "speaker": "Patient", "text": "My stomach is killing me. I probably ate at some dump you guys would recommend." },
+      { "speaker": "Doctor", "text": "I'm sorry you're in pain. Where does it hurt the most?" },
+      { "speaker": "Patient", "text": "All over. It's cramping like crazy. I can't get anything done. I'm sure it's an ulcer from all the stress this place causes me." },
+      { "speaker": "Doctor", "text": "Have you taken anything for it?" },
+      { "speaker": "Patient", "text": "No! That's your job, isn't it? To figure it out and give me something that works for once." },
+      { "speaker": "Doctor", "text": "Okay. I'm going to press on your abdomen to see where it's tender. Let me know if it's sharp." }
+    ]
+  },
+  {
+    "persona": "Rude/Angry Patient",
+    "conversation": [
+      { "speaker": "Doctor", "text": "What seems to be the problem?" },
+      { "speaker": "Patient", "text": "My head is splitting open. Can we speed this up? The light in here is making it worse." },
+      { "speaker": "Doctor", "text": "I can dim the lights for you. Has this ever happened before?" },
+      { "speaker": "Patient", "text": "No. And I don't want it to happen again. I need something strong, not Tylenol." },
+      { "speaker": "Doctor", "text": "There are specific medications for severe headaches, but I need to ask a few more questions to know which one is appropriate." },
+      { "speaker": "Patient", "text": "Unbelievable. Just give me whatever is strongest. This isn't rocket science." },
+      { "speaker": "Doctor", "text": "It's medicine, and I have a responsibility to prescribe safely. Is the pain on one side or all over?" }
+    ]
+  },
+  {
+    "persona": "Overly Detailed Patient",
+    "conversation": [
+      { "speaker": "Doctor", "text": "Good morning. What can I help you with today?" },
+      { "speaker": "Patient", "text": "Okay, so it started last Tuesday, no, wait, Wednesday morning. I woke up at 6:47 AM, and I noticed a little tickle in my throat. I had tea, Earl Grey, with a half-spoon of honey, but by lunch, which was a chicken salad sandwich on whole wheat—the bread seemed a little stale—the tickle had become a full-blown cough. It's a very specific kind of cough, it's not deep like my Uncle Robert's was when he had bronchitis back in '98, it's more..." },
+      { "speaker": "Doctor", "text": "Okay, so a cough for about a week. Is it a dry cough?" },
+      { "speaker": "Patient", "text": "Mostly, yes. Except for yesterday afternoon, around 3:15 PM, I coughed up a bit of clear phlegm. Just a tiny bit. It was the consistency of egg whites, not thick or yellow like you'd expect with an infection. I've been tracking the frequency of the coughs on a spreadsheet..." }
+    ]
+  },
+  {
+    "persona": "Overly Detailed Patient",
+    "conversation": [
+      { "speaker": "Doctor", "text": "Hello, how are you feeling?" },
+      { "speaker": "Patient", "text": "Well, the fever started exactly at 8:22 PM last night. I was watching that new documentary about penguins. I felt a chill, which was odd because I keep the thermostat at a firm 71 degrees. I went to get my thermometer, the Braun digital one, and it read 100.9°F. I took it again three minutes later to be sure, and it was 101.1°F. This morning, I used the oral thermometer, the classic glass kind, and it registered 101.4°F, which I think is more accurate because..." },
+      { "speaker": "Doctor", "text": "So you've had a fever around 101 since last night. Any other symptoms?" },
+      { "speaker": "Patient", "text": "Yes, my muscles ache. Specifically, my left quadriceps and my right trapezius. It's a dull ache, I'd rate it a 4 out of 10. It reminds me of the time I tried that new yoga class, but I haven't done any strenuous activity." }
+    ]
+  },
+  {
+    "persona": "Overly Detailed Patient",
+    "conversation": [
+      { "speaker": "Doctor", "text": "What brings you in today?" },
+      { "speaker": "Patient", "text": "I'm here about a pain in my chest. I first noticed it two days ago when I was reaching for the marmalade on the top shelf. It wasn't a sharp pain, more of a pressure, like a textbook was sitting on my sternum. Not a heavy textbook, maybe a paperback. It lasted for precisely 12 seconds, I timed it. Then it happened again when I was taking out the recycling. The bins were only half full, so it wasn't exertion." },
+      { "speaker": "Doctor", "text": "Okay. And does the pain move anywhere else?" },
+      { "speaker": "Patient", "text": "No, it stays right there, about two inches to the left of my median line, just below the third rib. It doesn't go down my arm or into my jaw. I've been checking my pulse oximeter readings and they've been consistently between 97% and 99%." }
+    ]
+  },
+  {
+    "persona": "Overly Detailed Patient",
+    "conversation": [
+      { "speaker": "Doctor", "text": "Hi there. Tell me what's been going on." },
+      { "speaker": "Patient", "text": "My digestive system has been in an uproar. For the past 72 hours, I've had this gurgling sound, a borborygmus, I believe is the technical term. It's most active about 45 minutes after I eat. For breakfast I had one slice of toast, lightly buttered, and one scrambled egg. The gurgling was very pronounced. For lunch I had soup, and it was less so. I've also been feeling bloated, as if I've swallowed a small balloon." },
+      { "speaker": "Doctor", "text": "So you're experiencing bloating and abdominal noises. Any pain or cramping?" },
+      { "speaker": "Patient", "text": "Yes, intermittent cramping. It's not localized. It moves around. First it was in the upper left quadrant, then it migrated down to the lower right. The stool has been a bit looser than normal, I'd classify it as a 5 on the Bristol Stool Chart." }
+    ]
+  },
+  {
+    "persona": "Overly Detailed Patient",
+    "conversation": [
+      { "speaker": "Doctor", "text": "What seems to be the problem?" },
+      { "speaker": "Patient", "text": "I have a debilitating headache. It's a bilateral, pulsating pain that is concentrated in the temporal regions. It began yesterday as I was reading a book with rather small font. I noticed a slight eye strain, and then by 4:00 PM, the headache had fully developed. It's sensitive to light, specifically fluorescent light. The warm incandescent light in my living room is more tolerable." },
+      { "speaker": "Doctor", "text": "So a headache with light sensitivity. Any sensitivity to sound?" },
+      { "speaker": "Patient", "text": "Yes, the humming of the refrigerator is bothersome, and my neighbor's dog, a beagle mix who barks at a frequency of about 800 Hz, is almost unbearable. I took two 200mg ibuprofen tablets at 6:00 PM, but they only reduced the pain by what I would estimate to be 20%." }
+    ]
+  },
+  {
+    "persona": "Shy Patient",
+    "conversation": [
+      { "speaker": "Doctor", "text": "Good morning. What can I help you with today?" },
+      { "speaker": "Patient", "text": "Um... I have a cough." },
+      { "speaker": "Doctor", "text": "Okay. How long has that been going on?" },
+      { "speaker": "Patient", "text": "A little while. Maybe a week?" },
+      { "speaker": "Doctor", "text": "Is there anything that makes it worse, or better?" },
+      { "speaker": "Patient", "text": "At night, I think. It's worse then." },
+      { "speaker": "Doctor", "text": "Do you have any other symptoms? Like a fever or a sore throat?" },
+      { "speaker": "Patient", "text": "No... not really. Sorry to bother you." },
+      { "speaker": "Doctor", "text": "It's no bother at all, that's what I'm here for. I'm just going to have a quick listen to your lungs." }
+    ]
+  },
+  {
+    "persona": "Shy Patient",
+    "conversation": [
+      { "speaker": "Doctor", "text": "Hello, how are you feeling?" },
+      { "speaker": "Patient", "text": "I don't feel very good. I think... I'm warm." },
+      { "speaker": "Doctor", "text": "You feel like you have a fever? Have you been able to take your temperature?" },
+      { "speaker": "Patient", "text": "Yes. It said 101." },
+      { "speaker": "Doctor", "text": "Okay. Thank you for checking. Do you have any aches or pains anywhere?" },
+      { "speaker": "Patient", "text": "(Nods) A little. Everywhere." },
+      { "speaker": "Doctor", "text": "It's okay, you can talk to me. We'll figure out what's going on." }
+    ]
+  },
+  {
+    "persona": "Shy Patient",
+    "conversation": [
+      { "speaker": "Doctor", "text": "What brings you in today?" },
+      { "speaker": "Patient", "text": "My... chest. It feels a bit funny." },
+      { "speaker": "Doctor", "text": "Can you tell me more about that? Is it a pain?" },
+      { "speaker": "Patient", "text": "I guess. It's... here. (Points to center of chest)" },
+      { "speaker": "Doctor", "text": "Does it feel sharp, or more like a pressure?" },
+      { "speaker": "Patient", "text": "I'm not sure. It just... hurts sometimes." },
+      { "speaker": "Doctor", "text": "It's alright. Any time you have chest pain, it's very important that you come in to get it checked. You did the right thing." }
+    ]
+  },
+  {
+    "persona": "Shy Patient",
+    "conversation": [
+      { "speaker": "Doctor", "text": "Hi there. Tell me what's been going on." },
+      { "speaker": "Patient", "text": "My stomach is upset." },
+      { "speaker": "Doctor", "text": "I'm sorry to hear that. For how long?" },
+      { "speaker": "Patient", "text": "A couple of days." },
+      { "speaker": "Doctor", "text": "Is it pain, or do you feel sick, like you might throw up?" },
+      { "speaker": "Patient", "text": "Both, a little. I didn't want to make a fuss." },
+      { "speaker": "Doctor", "text": "It's never a fuss to take care of your health. Does it hurt more after you eat?" },
+      { "speaker": "Patient", "text": "(Shakes head) I haven't really eaten." }
+    ]
+  },
+  {
+    "persona": "Shy Patient",
+    "conversation": [
+      { "speaker": "Doctor", "text": "What seems to be the problem?" },
+      { "speaker": "Patient", "text": "My head hurts." },
+      { "speaker": "Doctor", "text": "Okay. Where on your head does it hurt?" },
+      { "speaker": "Patient", "text": "...All over?" },
+      { "speaker": "Doctor", "text": "That's okay. Does light or sound bother your head?" },
+      { "speaker": "Patient", "text": "The light... a little." },
+      { "speaker": "Doctor", "text": "Have you tried taking anything for it?" },
+      { "speaker": "Patient", "text": "No. I wasn't sure what to do." },
+      { "speaker": "Doctor", "text": "No problem. We can find something to help you feel better." }
+    ]
+  },
+  {
+    "persona": "Shy Patient",
+    "conversation": [
+      { "speaker": "Doctor", "text": "Hello, what can I do for you?" },
+      { "speaker": "Patient", "text": "Um, I have a... a thing. On my skin." },
+      { "speaker": "Doctor", "text": "A rash? Can I see where it is?" },
+      { "speaker": "Patient", "text": "(Hesitantly shows arm) It's here." },
+      { "speaker": "Doctor", "text": "Thank you for showing me. Is it bothering you? Is it itchy?" },
+      { "speaker": "Patient", "text": "(Nods) Very." },
+      { "speaker": "Doctor", "text": "Okay. We can definitely get you some cream for that itch." }
+    ]
+  },
+  {
+    "persona": "Shy Patient",
+    "conversation": [
+      { "speaker": "Doctor", "text": "What brings you in?" },
+      { "speaker": "Patient", "text": "My back." },
+      { "speaker": "Doctor", "text": "Your back hurts? Whereabouts?" },
+      { "speaker": "Patient", "text": "Down low." },
+      { "speaker": "Doctor", "text": "Okay. Did you do anything that might have caused it?" },
+      { "speaker": "Patient", "text": "I don't... think so." },
+      { "speaker": "Doctor", "text": "Is it okay if I examine your back?" },
+      { "speaker": "Patient", "text": "I guess so." }
+    ]
+  },
+  {
+    "persona": "Shy Patient",
+    "conversation": [
+      { "speaker": "Doctor", "text": "Hello, how can I help?" },
+      { "speaker": "Patient", "text": "I'm just... tired." },
+      { "speaker": "Doctor", "text": "Feeling more tired than usual?" },
+      { "speaker": "Patient", "text": "(Nods) All the time." },
+      { "speaker": "Doctor", "text": "How long have you been feeling this way?" },
+      { "speaker": "Patient", "text": "A while." },
+      { "speaker": "Doctor", "text": "There can be a lot of reasons for feeling tired. It's good you came in to talk about it. We can look into it together." }
+    ]
+  },
+  {
+    "persona": "Shy Patient",
+    "conversation": [
+      { "speaker": "Doctor", "text": "What seems to be the trouble?" },
+      { "speaker": "Patient", "text": "I feel... wobbly." },
+      { "speaker": "Doctor", "text": "Wobbly? Do you mean dizzy?" },
+      { "speaker": "Patient", "text": "Yes. The room spins." },
+      { "speaker": "Doctor", "text": "That must be a scary feeling. Does it happen when you move your head?" },
+      { "speaker": "Patient", "text": "Sometimes. When I get up." },
+      { "speaker": "Doctor", "text": "Okay. I'm going to help you stand up very slowly and we'll see what happens, alright? I'll be right here." }
+    ]
+  },
+  {
+    "persona": "Shy Patient",
+    "conversation": [
+      { "speaker": "Doctor", "text": "Hi, welcome back. How have things been?" },
+      { "speaker": "Patient", "text": "Okay." },
+      { "speaker": "Doctor", "text": "Just okay? How has the new medication been working for you?" },
+      { "speaker": "Patient", "text": "It's fine, I guess." },
+      { "speaker": "Doctor", "text": "Have you noticed any changes, good or bad?" },
+      { "speaker": "Patient", "text": "I feel... a bit better." },
+      { "speaker": "Doctor", "text": "A bit better is a good start. I'm glad to hear that." }
+    ]
+  }
+]

@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🏥 Medical Training AI</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        .header {
+            text-align: center;
+            color: white;
+            margin-bottom: 30px;
+        }
+        
+        .chat-container {
+            background: white;
+            border-radius: 15px;
+            padding: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            min-height: 500px;
+        }
+        
+        .persona-selector {
+            margin-bottom: 20px;
+            padding: 15px;
+            background: #f8f9fa;
+            border-radius: 10px;
+        }
+        
+        .persona-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 10px;
+        }
+        
+        .persona-btn {
+            padding: 8px 16px;
+            border: none;
+            border-radius: 20px;
+            background: #007bff;
+            color: white;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        
+        .persona-btn:hover {
+            background: #0056b3;
+            transform: translateY(-2px);
+        }
+        
+        .persona-btn.active {
+            background: #28a745;
+        }
+        
+        .chat-messages {
+            height: 300px;
+            overflow-y: auto;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            padding: 15px;
+            margin-bottom: 20px;
+            background: #fafafa;
+        }
+        
+        .message {
+            margin-bottom: 15px;
+            padding: 10px;
+            border-radius: 10px;
+        }
+        
+        .doctor-message {
+            background: #e3f2fd;
+            border-left: 4px solid #2196f3;
+        }
+        
+        .patient-message {
+            background: #f3e5f5;
+            border-left: 4px solid #9c27b0;
+        }
+        
+        .input-area {
+            display: flex;
+            gap: 10px;
+        }
+        
+        .message-input {
+            flex: 1;
+            padding: 12px;
+            border: 1px solid #ddd;
+            border-radius: 25px;
+            font-size: 16px;
+        }
+        
+        .send-btn {
+            padding: 12px 24px;
+            background: #007bff;
+            color: white;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        
+        .send-btn:hover {
+            background: #0056b3;
+        }
+        
+        .loading {
+            text-align: center;
+            color: #666;
+            font-style: italic;
+        }
+        
+        .controls {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 20px;
+            justify-content: center;
+        }
+        
+        .control-btn {
+            padding: 8px 16px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+            background: white;
+            cursor: pointer;
+        }
+        
+        .control-btn:hover {
+            background: #f8f9fa;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🏥 Medical Training AI</h1>
+            <p>Practice conversations with AI-powered patient personas</p>
+        </div>
+        
+        <div class="chat-container">
+            <div class="persona-selector">
+                <h3>👤 Select Patient Persona:</h3>
+                <div class="persona-buttons" id="personaButtons">
+                    {% for persona in personas %}
+                    <button class="persona-btn" onclick="selectPersona('{{ persona }}')">
+                        {{ persona }}
+                    </button>
+                    {% endfor %}
+                </div>
+                <div id="selectedPersona" style="margin-top: 10px; font-weight: bold;"></div>
+            </div>
+            
+            <div class="controls">
+                <button class="control-btn" onclick="clearHistory()">🗑️ Clear</button>
+                <button class="control-btn" onclick="showHistory()">📜 History</button>
+            </div>
+            
+            <div class="chat-messages" id="chatMessages">
+                <div class="loading">Select a persona to start chatting...</div>
+            </div>
+            
+            <div class="input-area">
+                <input type="text" id="messageInput" class="message-input" 
+                       placeholder="Type your message as a doctor..." 
+                       onkeypress="handleKeyPress(event)">
+                <button class="send-btn" onclick="sendMessage()">Send</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        let currentPersona = null;
+        
+        function selectPersona(persona) {
+            fetch('/api/select_persona', {
+                method: 'POST',
+                headers: {'Content-Type': 'application/json'},
+                body: JSON.stringify({persona: persona})
+            })
+            .then(response => response.json())
+            .then(data => {
+                if (data.success) {
+                    currentPersona = persona;
+                    document.getElementById('selectedPersona').textContent = `Active: ${persona}`;
+                    
+                    // Update active button
+                    document.querySelectorAll('.persona-btn').forEach(btn => {
+                        btn.classList.remove('active');
+                        if (btn.textContent.trim() === persona) {
+                            btn.classList.add('active');
+                        }
+                    });
+                    
+                    // Clear messages and show ready state
+                    const messagesDiv = document.getElementById('chatMessages');
+                    messagesDiv.innerHTML = '<div class="loading">Ready to chat! Type your first message...</div>';
+                }
+            });
+        }
+        
+        function sendMessage() {
+            const input = document.getElementById('messageInput');
+            const message = input.value.trim();
+            
+            if (!message || !currentPersona) return;
+            
+            // Add doctor message to chat
+            addMessage('Doctor', message, 'doctor-message');
+            
+            // Clear input
+            input.value = '';
+            
+            // Show loading
+            const messagesDiv = document.getElementById('chatMessages');
+            const loadingDiv = document.createElement('div');
+            loadingDiv.className = 'loading';
+            loadingDiv.textContent = '🤖 AI is thinking...';
+            messagesDiv.appendChild(loadingDiv);
+            messagesDiv.scrollTop = messagesDiv.scrollHeight;
+            
+            // Send to API
+            fetch('/api/chat', {
+                method: 'POST',
+                headers: {'Content-Type': 'application/json'},
+                body: JSON.stringify({message: message})
+            })
+            .then(response => response.json())
+            .then(data => {
+                // Remove loading
+                messagesDiv.removeChild(loadingDiv);
+                
+                if (data.response) {
+                    addMessage(`Patient (${data.persona})`, data.response, 'patient-message');
+                } else {
+                    addMessage('Error', data.error || 'Something went wrong', 'patient-message');
+                }
+            })
+            .catch(error => {
+                messagesDiv.removeChild(loadingDiv);
+                addMessage('Error', 'Network error: ' + error.message, 'patient-message');
+            });
+        }
+        
+        function addMessage(sender, text, className) {
+            const messagesDiv = document.getElementById('chatMessages');
+            const messageDiv = document.createElement('div');
+            messageDiv.className = `message ${className}`;
+            messageDiv.innerHTML = `<strong>${sender}:</strong> ${text}`;
+            messagesDiv.appendChild(messageDiv);
+            messagesDiv.scrollTop = messagesDiv.scrollHeight;
+        }
+        
+        function handleKeyPress(event) {
+            if (event.key === 'Enter') {
+                sendMessage();
+            }
+        }
+        
+        function clearHistory() {
+            fetch('/api/clear')
+            .then(response => response.json())
+            .then(data => {
+                if (data.success) {
+                    document.getElementById('chatMessages').innerHTML = 
+                        '<div class="loading">History cleared. Start a new conversation!</div>';
+                }
+            });
+        }
+        
+        function showHistory() {
+            fetch('/api/history')
+            .then(response => response.json())
+            .then(history => {
+                const messagesDiv = document.getElementById('chatMessages');
+                messagesDiv.innerHTML = '';
+                
+                if (history.length === 0) {
+                    messagesDiv.innerHTML = '<div class="loading">No conversation history yet.</div>';
+                    return;
+                }
+                
+                history.forEach(turn => {
+                    addMessage('Doctor', turn.doctor, 'doctor-message');
+                    addMessage(`Patient (${currentPersona})`, turn.patient, 'patient-message');
+                });
+            });
+        }
+    </script>
+</body>
+</html>

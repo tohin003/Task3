@@ -1,0 +1,40 @@
+[
+  {
+    "persona": "Calm Cooperative Patient",
+    "persona_id": "calm_cooperative",
+    "conversation": [
+      {"speaker": "Doctor", "text": "Namaste. What brings you in today?", "hindi": "नमस्ते। आज आप यहाँ क्यों आए हैं?"},
+      {"speaker": "Patient", "text": "Namaste Doctor. I've had a persistent cough for about a week now.", "hindi": "नमस्ते डॉक्टर। मुझे एक हफ्ते से लगातार खांसी है।"},
+      {"speaker": "Doctor", "text": "I see. Is it a dry cough or are you bringing anything up?"},
+      {"speaker": "Patient", "text": "It's mostly dry, especially at night. Sometimes I feel a scratchy throat."},
+      {"speaker": "Doctor", "text": "Any fever, body aches, or breathing difficulty?"},
+      {"speaker": "Patient", "text": "No fever, Doctor. Just mild discomfort. I can breathe normally during the day."}
+    ]
+  },
+  {
+    "persona": "Anxious Patient",
+    "persona_id": "anxious_worried",
+    "conversation": [
+      {"speaker": "Doctor", "text": "Good morning. How can I help you today?"},
+      {"speaker": "Patient", "text": "डॉक्टर साहब, मैं बहुत डरा हुआ हूं! I have this cough and I read online it could be serious!"},
+      {"speaker": "Doctor", "text": "Let's not worry about worst case scenarios. How long have you had this cough?"},
+      {"speaker": "Patient", "text": "Five days, but it feels like forever! What if it's getting worse? Should I be worried?"},
+      {"speaker": "Doctor", "text": "I understand your concern. Let's examine you first and then decide on next steps."},
+      {"speaker": "Patient", "text": "Please be thorough, Doctor. I'm so worried I might have something serious."}
+    ]
+  },
+  {
+    "persona": "Shy Reserved Patient",
+    "persona_id": "shy_reserved",
+    "conversation": [
+      {"speaker": "Doctor", "text": "Please sit comfortably. What's bothering you?"},
+      {"speaker": "Patient", "text": "सर... बस... थोड़ी खांसी है। कोई बड़ी बात नहीं है शायद।"},
+      {"speaker": "Doctor", "text": "Okay. How long have you had this cough?"},
+      {"speaker": "Patient", "text": "Few days... maybe a week. I'm not sure exactly."},
+      {"speaker": "Doctor", "text": "Is it worse at any particular time?"},
+      {"speaker": "Patient", "text": "Night time... (speaks softly)"},
+      {"speaker": "Doctor", "text": "It's okay, you can tell me. Any difficulty in breathing?"},
+      {"speaker": "Patient", "text": "No, Doctor. Sorry for troubling you with small problem."}
+    ]
+  }
+]
